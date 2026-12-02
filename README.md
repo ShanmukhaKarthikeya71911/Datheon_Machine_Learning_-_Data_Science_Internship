@@ -443,7 +443,7 @@ Together, the projects demonstrate an end-to-end understanding of data preparati
 Machine Learning & Data Science Intern  
 Datheon
 
-GitHub: [Add your GitHub profile URL here]
+GitHub: https://github.com/ShanmukhaKarthikeya71911/Datheon_Machine_Learning_-_Data_Science_Internship.git
 
 ---
 
