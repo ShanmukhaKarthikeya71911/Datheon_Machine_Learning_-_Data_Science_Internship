@@ -444,7 +444,3 @@ Machine Learning & Data Science Intern
 Datheon
 
 GitHub: https://github.com/ShanmukhaKarthikeya71911/Datheon_Machine_Learning_-_Data_Science_Internship.git
-
----
-
-*This repository is intended for educational and internship project demonstration purposes.*
